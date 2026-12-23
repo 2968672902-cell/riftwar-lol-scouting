@@ -1,0 +1,26 @@
+{
+  "name": "riftwar-lol-scouting",
+  "version": "1.0.0",
+  "private": false,
+  "description": "RIFTWAR ROOM — Pro League of Legends Macro Scouting & Fearless Draft Management System (Cloud9 x JetBrains Hackathon Category 2)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5174",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4174",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.3",
+    "vite": "^6.4.6",
+    "vitest": "^3.0.5"
+  }
+}

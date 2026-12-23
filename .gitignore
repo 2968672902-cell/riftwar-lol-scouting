@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+# Keep .idea/runConfigurations/ tracked for JetBrains IDE hackathon submission
+.idea/*
+!.idea/runConfigurations/
+!.idea/runConfigurations/*.xml
