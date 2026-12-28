@@ -14,12 +14,15 @@
 2. **Interactive Fearless Draft War Room (`Fearless Draft`)**
    - Enforces the authentic **20-step pro tournament Pick/Ban sequence** across **Hard Fearless (Global Lockout)**, **Soft Fearless (Team Lockout)**, and **Standard** rules for **Bo3 & Bo5** series.
    - Live **Blue vs Red Win Probability Meter**, **5-Axis Composition Identity Radar** (Engage / Pick / Poke / Scaling / Teamfight), **AD/AP Damage Split Imbalance Alerts**, **Fearless Role Scarcity Crisis Tracker**, **Fearless Lockout Graveyard**, **AI Coach Recommendations** (1-click picks/target bans with pro rationales), **AI Single-Step & Full-Draft Simulation**, and **Commit Game -> Cascade Lockouts to Game 2–5**.
-3. **Player Champion Pools & Fearless Depth Matrix (`Player Pools`)**
+3. **Hextech ARAM Augment Simulator & Analyzer (`Hextech ARAM / 海克斯大乱斗`)**
+   - Full Howling Abyss 5v5 Hextech Augment drafting engine with **30 Prismatic / Gold / Silver augments** (including live **Pandora's Box** full-Prismatic transmutation, Giant Slayer, Dual Wield, Jeweled Gauntlet, Eureka, Apex Inventor, Vampirism, ADAPt/escAPADe, Mark: Flash Freeze).
+   - **Howling Abyss Dice Rerolls + Shared Team Bench**, **Lv.1 / Lv.7 / Lv.11 / Lv.15** 4-stage 3-choice drafting with **Per-Slot D-Roll**, real-time **AI Hero Synergy Fit Grades (`S+ / S / A / B`)**, interactive **Howling Abyss Bridge SVG**, adaptive core item hints, and a **5v5 Bridge Clash Teamfight Simulator**.
+4. **Player Champion Pools & Fearless Depth Matrix (`Player Pools`)**
    - Role-by-role head-to-head comparison (`TOP / JGL / MID / ADC / SUP`) with KDA, CS/m, DMG%, GD@15, Kill Participation, Signature/Meta/Pocket tagging, and **Game 4–5 Pinch Vulnerability Detection**.
-4. **Macro Telemetry & Interactive Summoner's Rift Map (`Macro & Rift Map`)**
+5. **Macro Telemetry & Interactive Summoner's Rift Map (`Macro & Rift Map`)**
    - Interactive SVG Rift Map switching live between **0–4m Jungle Pathing & 0–10m Gank Heatmaps**, **Control/Deep/Stealth Ward Hotspots**, and **Objective Pit Dominance**.
    - **0–35m Gold-Diff Trajectory Line Chart**, **Early/Mid/Late Game-Duration Win-Rate Curves**, and **GRID-Synced Match Log**.
-5. **GRID Esports Data Pipeline (`GRID Pipeline`)**
+6. **GRID Esports Data Pipeline (`GRID Pipeline`)**
    - Live **GRID Central Data / Series State GraphQL Connector** (`titleId: 3`, `x-api-key`) plus **Offline GRID Series State JSON Upload / Paste Parser** preloaded with a one-click official format sample that immediately merges into team metrics & match logs.
 
 ---

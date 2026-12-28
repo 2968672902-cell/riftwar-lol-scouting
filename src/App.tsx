@@ -1,7 +1,8 @@
-import { Activity, Database, FileSpreadsheet, Globe, Shield, Swords, Users } from 'lucide-react';
+import { Activity, Database, FileSpreadsheet, Globe, Shield, Snowflake, Swords, Users } from 'lucide-react';
 import { useState } from 'react';
 import { FearlessDraftView } from './components/FearlessDraftView';
 import { GridDataView } from './components/GridDataView';
+import { HextechAramView } from './components/HextechAramView';
 import { MacroTelemetryView } from './components/MacroTelemetryView';
 import { PlayerPoolsView } from './components/PlayerPoolsView';
 import { ScoutingBriefView } from './components/ScoutingBriefView';
@@ -9,7 +10,7 @@ import { type GridParsedResult, mergeGridMatchesIntoTeams } from './data/gridCli
 import { PRO_TEAMS } from './data/proTeams';
 import type { GridConnectionState, Lang, ProTeam } from './types';
 
-type TabId = 'brief' | 'draft' | 'pools' | 'macro' | 'grid';
+type TabId = 'brief' | 'draft' | 'aram' | 'pools' | 'macro' | 'grid';
 
 export default function App() {
   const [lang, setLang] = useState<Lang>('en');
@@ -62,6 +63,7 @@ export default function App() {
   const navItems: Array<{ id: TabId; icon: typeof FileSpreadsheet; en: string; zh: string }> = [
     { id: 'brief', icon: FileSpreadsheet, en: 'Scouting Brief', zh: '赛前简报' },
     { id: 'draft', icon: Swords, en: 'Fearless Draft', zh: '全局 BP 模拟' },
+    { id: 'aram', icon: Snowflake, en: 'Hextech ARAM', zh: '海克斯大乱斗' },
     { id: 'pools', icon: Users, en: 'Player Pools', zh: '选手英雄池' },
     { id: 'macro', icon: Activity, en: 'Macro & Rift Map', zh: '宏观与地图' },
     { id: 'grid', icon: Database, en: 'GRID Pipeline', zh: 'GRID 数据源' }
@@ -170,6 +172,7 @@ export default function App() {
           />
         )}
         {tab === 'draft' && <FearlessDraftView ourTeam={ourTeam} oppTeam={oppTeam} lang={lang} />}
+        {tab === 'aram' && <HextechAramView lang={lang} />}
         {tab === 'pools' && <PlayerPoolsView ourTeam={ourTeam} oppTeam={oppTeam} lang={lang} />}
         {tab === 'macro' && <MacroTelemetryView ourTeam={ourTeam} oppTeam={oppTeam} lang={lang} />}
         {tab === 'grid' && (
