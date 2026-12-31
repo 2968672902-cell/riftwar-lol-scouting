@@ -43,6 +43,12 @@ npm run build   # Strict TypeScript check + production bundle
 - **Pure, Testable Analytics Core**: The 20-step Fearless Draft state machine (`src/engine/draftEngine.ts`), win-probability & AI recommender, scouting report generator (`src/engine/scoutingAnalytics.ts`), and GRID Series State JSON parser (`src/data/gridClient.ts`) are 100% pure TypeScript modules decoupled from React UI, verified with Vitest inside JetBrains WebStorm / IntelliJ IDEA.
 - **Instant Bilingual Support**: Defaults to English for international coaches/judges with an instant **EN / 中文** switcher in the top command bar.
 
+## About the Builder — High-Elo Domain Expertise
+
+Built by a **Level 388** League of Legends veteran who peaked at **Grandmaster (傲世宗师, 267 LP, 52% WR across 456 Season 11 Solo/Duo games)**, consistently maintained **Diamond II–III** across multiple seasons, and earned the rare **Arena God (`斗魂竞技场之神`)** mastery title. Firsthand high-elo experience with multi-game champion-pool pinches, jungle pathing timings, objective trade-offs, and Riot's augment system directly informed **RIFTWAR ROOM**'s Hard Fearless Bo5 draft heuristics, Rift macro overlays, and 30-augment Hextech ARAM synergy engine.
+
+![Builder Domain Expertise — Grandmaster 267 LP, Level 388 & Arena God](./docs/builder-credentials.png)
+
 ## License
 
 Released under the [MIT License](./LICENSE).

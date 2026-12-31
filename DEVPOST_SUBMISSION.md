@@ -39,6 +39,9 @@ We architected a strictly typed, UI-independent TypeScript analytics core (`src/
 - **Modeling Multi-Game Fearless Scarcity & Flex Roles**: Standard draft tools treat roles statically. We implemented a greedy flex-role solver (`assignRolesForPicks`) and live `computeRoleScarcity` tracker so dual-role champions (Aurora, Ambessa, Skarner, Rumble, Taliyah, Corki) dynamically preserve flex value in Pick Phase 1 while flagging S-tier role squeezes in Games 3–5.
 - **Zero-Friction GRID Data Demoing**: Since judges and coaches may test offline or without an active API key, we built a dual-mode GRID pipeline supporting both live `x-api-key` GraphQL queries and 1-click/drag-and-drop GRID Series State JSON parsing that mutates team metrics in real time.
 
+### About the Builder — High-Elo Domain Expertise
+Built by a **Level 388** League of Legends veteran who peaked at **Grandmaster (`傲世宗师`, 267 LP, 52% win rate across 456 Season 11 Solo/Duo games)**, consistently maintained **Diamond II–III** across multiple seasons, and unlocked the **Arena God (`斗魂竞技场之神`)** mastery title (verified client & ranked history card included in the Image Gallery). Firsthand high-elo experience with draft counter-picks, early jungle pathing timers, objective control trade-offs, and Riot's augment mechanics directly shaped RIFTWAR ROOM's Hard Fearless Bo5 scarcity detector, macro telemetry map, and 30-augment Hextech ARAM simulator.
+
 ### Licensing
 Open-sourced under the **MIT License** (`LICENSE`).
 
